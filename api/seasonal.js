@@ -41,7 +41,8 @@ export default async function handler(req, res) {
       strip: true,
       cta: {
         title: 'Want Stag on the job?',
-        note: 'Weekend and after-5 pm emergency calls carry a $250 emergency fee.',
+        // To reinstate: 'Weekend and after-5 pm emergency calls carry a $250 emergency fee.'
+        note: 'Call or text us to book a visit.',
       },
     });
 

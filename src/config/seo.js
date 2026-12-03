@@ -4,7 +4,7 @@
 export const PAGE_META = {
   '/': {
     title: 'Mobile RV Repair in Central Arkansas | Stag: Mobile RV Tech',
-    description: 'Certified mobile RV repair across central Arkansas. AC, plumbing, electrical, winterizing and pre-purchase inspections done on-site at your home, campground or storage lot.',
+    description: 'Qualified mobile RV repair across central Arkansas. AC, plumbing, electrical, winterizing and pre-purchase inspections done on-site at your home, campground or storage lot.',
     heading: 'Mobile RV repair in central Arkansas. We fix it on-site.',
   },
   '/services': {
@@ -19,7 +19,7 @@ export const PAGE_META = {
   },
   '/about': {
     title: 'About Stag: Mobile RV Tech | Central Arkansas RV Repair',
-    description: 'Stag: Mobile RV Tech brings certified, insured RV technicians to RV owners across central Arkansas, with hands-on experience fixing RVs at your site.',
+    description: 'Stag: Mobile RV Tech brings qualified, insured RV technicians to RV owners across central Arkansas, with hands-on experience fixing RVs at your site.',
     heading: 'About Stag: Mobile RV Tech',
   },
   '/contact': {

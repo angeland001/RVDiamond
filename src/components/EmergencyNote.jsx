@@ -1,7 +1,9 @@
 import { SITE } from '../config/site';
 
 // After-hours / weekend emergency fee callout. Shown under every hours listing.
+// Renders nothing while SITE.emergencyFee is unset.
 export default function EmergencyNote({ className = '' }) {
+  if (!SITE.emergencyFee) return null;
   return (
     <p className={`emergency-note ${className}`.trim()}>
       <svg className="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">

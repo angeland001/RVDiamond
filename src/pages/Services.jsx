@@ -197,7 +197,9 @@ const FAQS = [
   },
   {
     q: 'When are you open?',
-    a: `${SITE.hours}. Weekend and after-5 pm emergency calls carry a ${SITE.emergencyFee} emergency fee.`,
+    a: SITE.emergencyFee
+      ? `${SITE.hours}. Weekend and after-5 pm emergency calls carry a ${SITE.emergencyFee} emergency fee.`
+      : `${SITE.hours}.`,
   },
 ];
 

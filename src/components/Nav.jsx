@@ -131,7 +131,7 @@ export default function Nav() {
             {label}
           </Link>
         ))}
-        <div className="nav-drawer-tagline">{SITE.name} · Central Arkansas · Est. '14</div>
+        <div className="nav-drawer-tagline">{SITE.name} · Central Arkansas</div>
       </nav>
     </>
   );

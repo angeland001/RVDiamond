@@ -147,7 +147,8 @@ export default async function handler(req, res) {
           hero: { file: 'hero-confirmation.jpg', alt: 'Illustration of a vintage travel trailer' },
           cta: {
             title: 'Need us sooner?',
-            note: 'Call or text us. Weekend and after-5 pm emergency calls carry a $250 emergency fee.',
+            // To reinstate: 'Call or text us. Weekend and after-5 pm emergency calls carry a $250 emergency fee.'
+            note: 'Call or text us.',
           },
         });
 

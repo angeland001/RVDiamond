@@ -61,7 +61,7 @@ export default function About() {
             </p>
             <p>
               Stag: Mobile RV Tech exists to make the rough moments smooth. Every job gets a
-              certified technician, real attention to what you need and the skills to back it
+              qualified technician, real attention to what you need and the skills to back it
               up — no runaround, no guesswork, just the work done right.
             </p>
 
@@ -76,8 +76,8 @@ export default function About() {
               </div>
             </div>
 
-            <div className="about-creds" aria-label="Certifications">
-              <span className="chip"><CheckIcon />RVTAA Certified RV Service Technician</span>
+            <div className="about-creds" aria-label="Qualifications">
+              <span className="chip"><CheckIcon />Qualified RV Technician</span>
               <span className="chip"><CheckIcon />EPA 608</span>
               <span className="chip"><CheckIcon />Insured &amp; Bonded</span>
             </div>
@@ -86,7 +86,7 @@ export default function About() {
       </section>
 
       <section className="cta-strip" aria-labelledby="cta-about">
-        <h2 id="cta-about">Need a certified tech? Pick up the phone.</h2>
+        <h2 id="cta-about">Need a qualified tech? Pick up the phone.</h2>
         <p className="cta-sub">{SITE.hours}</p>
         <EmergencyNote className="emergency-note--cta" />
         <a className="btn btn-primary" href={SITE.phoneHref} aria-label={`Call ${SITE.name} at ${SITE.phone}`}>

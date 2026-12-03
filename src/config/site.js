@@ -13,7 +13,9 @@ export const SITE = {
   city:       'Beebe',
   region:     'AR',
   hours:      'Mon – Fri · 9 am – 5 pm',
-  emergencyFee: '$250',
+  // After-hours emergency fee. Set to null to hide it everywhere; set back to '$250' to reinstate.
+  // (The API emails in api/contact.js and api/seasonal.js have their own wording to restore too.)
+  emergencyFee: null,
   logo:       '/assets/logo/stag-badge-128.webp',
   logoFull:   '/assets/logo/stag-emblem-600.png',
   // Horizontal banner split into pieces (cream/rust on transparent) so the nav can morph it.

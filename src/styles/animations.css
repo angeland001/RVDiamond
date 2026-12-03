@@ -228,13 +228,37 @@
   text-align: center;
 }
 
+/* Soft, edgeless scrim behind the hero text: dark at the centre, feathering to
+   nothing, so the text reads over bright frames without a visible box. */
+.scroll-anim-stage::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  left: 50%;
+  top: 50%;
+  width: min(140vw, 1300px);
+  height: 190%;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(
+    closest-side,
+    rgba(31, 22, 16, .78) 0%,
+    rgba(31, 22, 16, .6) 45%,
+    rgba(31, 22, 16, .25) 75%,
+    rgba(31, 22, 16, 0) 100%
+  );
+  pointer-events: none;
+}
+.scroll-anim-stage > * {
+  text-shadow: 0 2px 18px rgba(31, 22, 16, .7), 0 1px 3px rgba(31, 22, 16, .6);
+}
+
 .scroll-anim-eyebrow {
   font-family: var(--font-mono);
   font-size: 11px;
   letter-spacing: .22em;
   text-transform: uppercase;
-  color: var(--teal);
-  opacity: calc(1 - var(--p, 0) * .5);
+  color: #5fd3c6; /* lighter teal: 11px text needs 4.5:1 on the panel */
+  opacity: calc(1 - var(--p, 0) * .25);
   transition: opacity .1s linear;
 }
 .scroll-anim-title {

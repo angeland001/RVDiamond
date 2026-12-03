@@ -187,8 +187,8 @@ export default function Home() {
                   <SplitText text="We fix it on-site." delay={120} duration={1.4} startIndex={7} />
                 </span>
               </h1>
-              <p className="scroll-anim-sub" aria-label="One call. Certified techs. Same day. No tow.">
-                <SplitText text="One call. Certified techs. Same day. No tow." delay={120} duration={1.4} />
+              <p className="scroll-anim-sub" aria-label="One call. Qualified techs. Same day. No tow.">
+                <SplitText text="One call. Qualified techs. Same day. No tow." delay={120} duration={1.4} />
               </p>
             </div>
 
@@ -212,12 +212,12 @@ export default function Home() {
               <span className="accent-text">We come to you.</span>
             </h2>
             <p className="hero-sub">
-              Stag: Mobile RV Tech sends certified RV technicians and fully equipped
+              Stag: Mobile RV Tech sends qualified RV technicians and fully equipped
               service trucks to you — at home, the campground, the storage lot or the
               roadside — across our central Arkansas service area.
             </p>
-            <ul className="hero-bullets" aria-label="Certifications and highlights">
-              <li><CheckIcon />RVTAA Certified</li>
+            <ul className="hero-bullets" aria-label="Qualifications and highlights">
+              <li><CheckIcon />Qualified RV Technician</li>
               <li><CheckIcon />Insured</li>
               <li><CheckIcon />Hands-on RV experience</li>
               <li><CheckIcon />All brands</li>
